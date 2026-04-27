@@ -1,0 +1,51 @@
+# KPMP patient data — excluded per data use agreement
+*.h5
+*.svs
+*.ndpi
+*.tiff
+*.mrxs
+*.scn
+*.bif
+macenko_references/
+
+# Logs containing slide or patient IDs
+extraction_log.csv
+completed_slides.txt
+encoding_log.csv
+encoded_slides.txt
+extraction_log.csv
+
+# Data splits and CV outputs
+data_splits.json
+cv_predictions.npy
+cv_labels.npy
+cv_probs.npy
+training_log.txt
+
+# Model weights — too large for GitHub, available on OneDrive
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
